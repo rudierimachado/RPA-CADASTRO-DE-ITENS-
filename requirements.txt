@@ -1,0 +1,9 @@
+python-dotenv==1.0.0
+openpyxl
+pyautogui
+pygetwindow
+psutil
+pywin32
+opencv-python
+numpy
+pyperclip
